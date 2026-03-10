@@ -14,7 +14,7 @@
         ),
         body: Center(
           child: Container(
-            child: Text("Welcome to $days Flutter $name"),
+            child: Text("Welcome to $days Flutter, $name"),
           ),
         ),
         drawer: Drawer(),
