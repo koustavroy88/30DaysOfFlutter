@@ -34,7 +34,8 @@ class _LogInPageState extends State<LogInPage> {
           key: _formkey,
           child: Column(
             children: [
-              Image.asset('assets/images/login_image.png',
+              Image.asset(
+                'assets/images/login_image.png',
               fit: BoxFit.cover,
               ),
               SizedBox(
