@@ -15,7 +15,7 @@ import 'package:flutter_catalog/widgets/drawer.dart';
         ),
         body: Center(
           child: Container(
-            child: Text("Welcome to $days Flutter, $name"),
+            child: Text(context.runtimeType.toString()),
           ),
         ),
         drawer: MyDrawer(),
