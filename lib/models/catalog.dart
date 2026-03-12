@@ -1,5 +1,48 @@
+
+class CatalogModel{
+  static final Items = [
+  Item(
+    id: 1,
+    name: "iPhone 12 Pro",
+    desc: "Apple iPhone 12th generation",
+    price: 999,
+    color: "#33505a",
+    image:
+        "https://m.media-amazon.com/images/I/71ZOtNdaZCL._SL1500_.jpg",
+  ),
+  Item(
+    id: 2,
+    name: "Pixel 5",
+    desc: "Google Pixel phone 5th generation",
+    price: 699,
+    color: "#00ac51",
+    image:
+        "https://m.media-amazon.com/images/I/81-fNmQqlLL._SL1500_.jpg",
+  ),
+  Item(
+    id: 3,
+    name: "Laptop",
+    desc: "Powerful laptop for work",
+    price: 1299,
+    color: "#e0bfae",
+    image:
+        "https://m.media-amazon.com/images/I/61aUBxqc5PL._SL1500_.jpg",
+  ),
+  Item(
+    id: 4,
+    name: "AirPods",
+    desc: "Wireless earphones",
+    price: 199,
+    color: "#ffffff",
+    image:
+        "https://m.media-amazon.com/images/I/61SUj2aKoEL._SL1500_.jpg",
+  ),
+];
+}
+
+
 class Item{
-  final String id;
+  final int id;
   final String name;
   final String desc;
   final int price;
@@ -10,41 +53,3 @@ class Item{
 
 }
 
-final products = [
-  Item(
-    id: "Codepur001",
-    name: "iPhone 12 Pro",
-    desc: "Apple iPhone 12th generation",
-    price: 999,
-    color: "#33505a",
-    image:
-        "https://m.media-amazon.com/images/I/71ZOtNdaZCL._SL1500_.jpg",
-  ),
-  Item(
-    id: "Codepur002",
-    name: "Pixel 5",
-    desc: "Google Pixel phone 5th generation",
-    price: 699,
-    color: "#00ac51",
-    image:
-        "https://m.media-amazon.com/images/I/81-fNmQqlLL._SL1500_.jpg",
-  ),
-  Item(
-    id: "Codepur003",
-    name: "Laptop",
-    desc: "Powerful laptop for work",
-    price: 1299,
-    color: "#e0bfae",
-    image:
-        "https://m.media-amazon.com/images/I/61aUBxqc5PL._SL1500_.jpg",
-  ),
-  Item(
-    id: "Codepur004",
-    name: "AirPods",
-    desc: "Wireless earphones",
-    price: 199,
-    color: "#ffffff",
-    image:
-        "https://m.media-amazon.com/images/I/61SUj2aKoEL._SL1500_.jpg",
-  ),
-];
