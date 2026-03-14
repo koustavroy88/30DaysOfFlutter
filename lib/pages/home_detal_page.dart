@@ -13,7 +13,9 @@ class HomeDetailPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(),
+      appBar: AppBar(
+        backgroundColor: Colors.transparent,
+      ),
       backgroundColor: MyTheme.creamColor,
       bottomNavigationBar: Container(
         color: Colors.white,
@@ -30,8 +32,8 @@ class HomeDetailPage extends StatelessWidget {
                 shape: WidgetStateProperty.all(StadiumBorder(),
                 )
             ), 
-            child: "Buy".text.make(),
-            ).wh(100, 50),
+            child: "Add to Cart".text.make(),
+            ).wh(120, 50),
           ],
         ).p32(),
       ),
@@ -56,6 +58,7 @@ class HomeDetailPage extends StatelessWidget {
                         catalog.name.text.xl4.color(MyTheme.darkBluishColor).bold.make(),
                         catalog.desc.text.xl.textStyle(context.captionStyle).make(),
                         10.heightBox,
+                        "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.".text.textStyle(context.captionStyle).make().p16()
                       ],
                     ).py64(),
                   ),

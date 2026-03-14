@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_catalog/pages/cart_page.dart';
 import 'package:flutter_catalog/pages/home_page.dart';
 import 'package:flutter_catalog/pages/login_page.dart';
 import 'package:flutter_catalog/widgets/themes.dart';
@@ -28,6 +29,7 @@ class MyApp extends StatelessWidget {
         "/": (context)=>LogInPage(),
         MyRoutes.homeRoute: (context)=>HomePage(),
         MyRoutes.loginRoute: (context)=>LogInPage(),
+        MyRoutes.cartRoute: (context)=>CartPage(),
       },
     );
   }
