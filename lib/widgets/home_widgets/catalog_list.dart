@@ -15,12 +15,12 @@ class CatalogList extends StatelessWidget {
       shrinkWrap: true,
       itemCount: CatalogModel.Items.length,
       itemBuilder: (context, index){
-        final catalog = CatalogModel.Items[index];
+        final catalog = CatalogModel.getByPosition(index);
         return InkWell(
           onTap: ()=>Navigator.push(
             context, MaterialPageRoute(
               builder: (context)=>HomeDetailPage(
-                catalog: catalog
+                catalog: catalog,
                 ),
           ),
           ),
