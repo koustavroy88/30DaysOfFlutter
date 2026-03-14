@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_catalog/utils/routes.dart';
+import 'package:velocity_x/velocity_x.dart';
 
 class LogInPage extends StatefulWidget {
   @override
@@ -28,7 +29,7 @@ class _LogInPageState extends State<LogInPage> {
   @override
   Widget build(BuildContext context) {
     return Material(
-      color: Colors.white,
+      color: context.canvasColor,
       child: SingleChildScrollView(
         child: Form(
           key: _formkey,
@@ -95,7 +96,7 @@ class _LogInPageState extends State<LogInPage> {
                 ),
           
                 Material(
-                  color: Colors.deepPurple,
+                  color: context.theme.floatingActionButtonTheme.backgroundColor,
                   borderRadius: 
                     BorderRadius.circular(changedButton? 50 : 8),
                   child: InkWell(

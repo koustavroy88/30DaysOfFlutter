@@ -16,18 +16,22 @@ class HomeDetailPage extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: Colors.transparent,
       ),
-      backgroundColor: MyTheme.creamColor,
+      backgroundColor: context.canvasColor,
       bottomNavigationBar: Container(
-        color: Colors.white,
+        color: context.cardColor,
         child: ButtonBar(
           alignment: MainAxisAlignment.spaceBetween,
           buttonPadding: EdgeInsets.zero,
           children: [
             "\$${catalog.price}".text.xl4.red800.bold.xl.make(),
-            ElevatedButton(onPressed: (){},
-            style: ButtonStyle(
+            ElevatedButton(
+              onPressed: (){},
+              style: ButtonStyle(
               backgroundColor: WidgetStateProperty.all(
-                MyTheme.darkBluishColor,
+                context.theme.floatingActionButtonTheme.backgroundColor,
+                ),
+                foregroundColor: WidgetStateProperty.all(
+                  Colors.white,
                 ),
                 shape: WidgetStateProperty.all(StadiumBorder(),
                 )
@@ -51,11 +55,11 @@ class HomeDetailPage extends StatelessWidget {
                   arcType: VxArcType.convey,
                   edge: VxEdge.top,
                   child: Container(
-                    color: Colors.white,
+                    color: context.cardColor,
                     width: context.screenWidth,
                     child: Column(
                       children: [
-                        catalog.name.text.xl4.color(MyTheme.darkBluishColor).bold.make(),
+                        catalog.name.text.xl4.color(context.theme.colorScheme.onSurface).bold.make(),
                         catalog.desc.text.xl.textStyle(context.captionStyle).make(),
                         10.heightBox,
                         "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.".text.textStyle(context.captionStyle).make().p16()

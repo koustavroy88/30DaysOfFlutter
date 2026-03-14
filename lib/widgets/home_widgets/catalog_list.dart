@@ -52,7 +52,7 @@ class CatalogItem extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                catalog.name.text.color(MyTheme.darkBluishColor).bold.make(),
+                catalog.name.text.color(context.theme.colorScheme.onSurface).bold.make(),
                 catalog.desc.text.textStyle(context.captionStyle).make(),
                 10.heightBox,
                 ButtonBar(
@@ -63,10 +63,16 @@ class CatalogItem extends StatelessWidget {
                     ElevatedButton(onPressed: (){},
                     style: ButtonStyle(
                       backgroundColor: WidgetStateProperty.all(
-                        MyTheme.darkBluishColor,
+                        // MyTheme.darkBluishColor
+                        context.theme.floatingActionButtonTheme.backgroundColor
+                        ,
                         ),
-                        shape: WidgetStateProperty.all(StadiumBorder(),
-                        )
+                        shape: WidgetStateProperty.all(
+                          StadiumBorder(),
+                        ),
+                        foregroundColor: WidgetStateProperty.all(
+                          Colors.white,
+                        ),
                     ), 
                     child: "Add to Cart".text.make(),
                     ),
@@ -77,7 +83,7 @@ class CatalogItem extends StatelessWidget {
             )
         ],
       ),
-    ).roundedLg.white.square(150).make().py16();
+    ).roundedLg.color(context.cardColor).square(150).make().py16();
   }
 }
 

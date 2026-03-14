@@ -15,6 +15,6 @@ class CatalogImage extends StatelessWidget {
     return Image.network(
     image,
     fit: BoxFit.contain,
-    ).box.color(MyTheme.creamColor).roundedSM.p16.make().p16().w40(context);
+    ).box.color(context.canvasColor).roundedSM.p16.make().p16().w40(context);
   }
 }
