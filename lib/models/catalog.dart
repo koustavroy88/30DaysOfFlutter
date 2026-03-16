@@ -1,12 +1,20 @@
 
 class CatalogModel{
+
+  static final catModel = CatalogModel._internal();
+
+  CatalogModel._internal();
+
+  factory CatalogModel()=> catModel;
+
+
   static List<Item> Items = [];
 
   // Get item by id
-  static Item getById(int id) => Items.firstWhere((element)=> element.id == id, orElse: null);
+  Item getById(int id) => Items.firstWhere((element)=> element.id == id, orElse: null);
 
   // Get item by position
-  static Item getByPosition(int pos) => Items[pos];
+  Item getByPosition(int pos) => Items[pos];
 }
 
 
